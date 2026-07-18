@@ -3,40 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dubblu - Social Media Management</title>
+    <meta name="robots" content="noindex, nofollow">
+    <title>Dubblu Portal</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
         body { font-family: 'Inter', sans-serif; background-color: #000000; color: #ffffff; }
-        .text-postiz-purple { color: #7C3AED; }
-        .bg-postiz-purple { background-color: #7C3AED; }
-        .hover-bg-postiz-purple:hover { background-color: #6D28D9; }
     </style>
 </head>
 <body class="min-h-screen flex flex-col items-center justify-center p-6 text-center">
 
-    <main class="w-full max-w-md space-y-12">
-        <div class="space-y-4">
-            <h1 class="text-5xl font-extrabold tracking-tighter">
-                postiz<span class="text-postiz-purple">.</span>dubblu
+    <main class="w-full max-w-xs space-y-8">
+        <div>
+            <h1 class="text-4xl font-extrabold tracking-tighter">
+                dubblu<span class="text-[#7C3AED]">.</span>app
             </h1>
-            <p class="text-zinc-400 text-lg">
-                Your minimal social media management platform.
-            </p>
         </div>
 
-        <div>
-            <a href="https://postiz.dubblu.app" class="inline-block w-full py-4 px-8 bg-postiz-purple text-white font-bold rounded-xl transition-all transform hover:scale-105 active:scale-95 shadow-lg shadow-purple-500/20">
-                Launch App
+        <div class="space-y-3">
+            <a href="https://postiz.dubblu.app" class="block w-full py-3.5 px-6 bg-[#7C3AED] hover:bg-[#6D28D9] text-white font-bold rounded-xl transition-colors">
+                Postiz
+            </a>
+            <a href="https://coolify.dubblu.app" class="block w-full py-3.5 px-6 bg-zinc-900 hover:bg-zinc-800 text-white font-bold rounded-xl transition-colors">
+                Coolify
+            </a>
+            <a href="https://openclaw.dubblu.app" class="block w-full py-3.5 px-6 bg-zinc-900 hover:bg-zinc-800 text-white font-bold rounded-xl transition-colors">
+                OpenClaw
             </a>
         </div>
     </main>
 
-    <footer class="mt-24 flex space-x-6 text-sm text-zinc-600">
+    <footer class="mt-16 flex space-x-6 text-xs text-zinc-600">
         <a href="terms.html" class="hover:text-zinc-400 transition-colors">Terms of Service</a>
         <a href="privacy.html" class="hover:text-zinc-400 transition-colors">Privacy Policy</a>
+        
+        <!-- HIDDEN HONEYPOTS FOR BOTS -->
+        <a href="admin-portal.html" class="hidden-trap" style="display: none !important; opacity: 0; width: 0; height: 0; position: absolute; left: -9999px;" tabindex="-1" aria-hidden="true" rel="nofollow">Admin Portal</a>
+        <a href="wp-admin.html" class="hidden-trap" style="display: none !important; opacity: 0; width: 0; height: 0; position: absolute; left: -9999px;" tabindex="-1" aria-hidden="true" rel="nofollow">WordPress Login</a>
     </footer>
 
 </body>
 </html>
-
